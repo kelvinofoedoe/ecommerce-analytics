@@ -3,7 +3,7 @@ from sqlalchemy import create_engine
 import os
 
 # Database connection
-engine = create_engine('postgresql://postgres:Password#08@localhost:5432/olist_ecommerce')
+engine = create_engine('postgresql://admin@localhost:5432/olist_ecommerce')
 
 # Path to your data
 data_path = os.path.expanduser('~/projects/ecommerce-analytics/archive-2/')

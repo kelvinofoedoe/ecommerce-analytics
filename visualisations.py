@@ -5,7 +5,7 @@ from sqlalchemy import create_engine
 import os
 
 # Connection
-engine = create_engine('postgresql://postgres:Password#08@localhost:5432/olist_ecommerce')
+engine = create_engine('postgresql://admin@localhost:5432/olist_ecommerce')
 
 # Output folder
 os.makedirs('charts', exist_ok=True)

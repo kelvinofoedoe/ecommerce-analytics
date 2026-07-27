@@ -15,7 +15,7 @@ st.set_page_config(
 # ── Connection ────────────────────────────────────────────
 @st.cache_resource
 def get_engine():
-    return create_engine('postgresql://postgres:Password#08@localhost:5432/olist_ecommerce')
+    return create_engine('postgresql://admin@localhost:5432/olist_ecommerce')
 
 engine = get_engine()
 
